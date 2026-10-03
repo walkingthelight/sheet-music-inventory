@@ -70,9 +70,10 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-PROJECT_DIR = Path(
-    "/Users/carlosdeleon/_Claude Working Folder/projects in work/sheet_music_inventory"
-)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # repo root, for `pa`
+from pa import paths  # noqa: E402
+
+PROJECT_DIR = paths.WORKING_FOLDER / "projects in work" / "sheet_music_inventory"
 LIBRARY = PROJECT_DIR / "Sheet Music Box"
 DB_PATH = PROJECT_DIR / "sheet_music.db"
 MODEL = "qwen2.5vl:7b"
