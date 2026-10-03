@@ -39,6 +39,10 @@ script's dupe-skip report; not this script's job to delete them).
 Usage:
     python3 seed_books.py --dry-run    # report match statistics, write nothing
     python3 seed_books.py --execute    # write to sheet_music.db
+
+Project: Sheet-music inventory (vision pipeline)
+Status: superseded
+Needs: pip: openpyxl
 """
 import argparse
 import hashlib

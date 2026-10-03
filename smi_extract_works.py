@@ -50,6 +50,10 @@ not by gating every one of 1,500+ books through a manual pre-screen call.
 Usage:
     python3 smi_extract_works.py --folder "Books" [--limit N] [--dry-run]
     python3 smi_extract_works.py --folder "Sheet Music Box" --resume
+
+Project: Sheet-music inventory (ToC/DB pipeline)
+Status: active
+Needs: programs: pdftoppm; Ollama (qwen2.5vl:7b)
 """
 import argparse
 import base64
