@@ -37,8 +37,8 @@ unique hash, duplicate files themselves left untouched on disk (see the
 script's dupe-skip report; not this script's job to delete them).
 
 Usage:
-    python3 seed_books.py --dry-run    # report match statistics, write nothing
-    python3 seed_books.py --execute    # write to sheet_music.db
+    python3 smi_seed_books.py --dry-run    # report match statistics, write nothing
+    python3 smi_seed_books.py --execute    # write to sheet_music.db
 
 Project: Sheet-music inventory (vision pipeline)
 Status: superseded
@@ -56,13 +56,12 @@ from pathlib import Path
 
 import openpyxl
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # repo root, for `pa`
-from pa import paths  # noqa: E402
+import paths  # noqa: E402
 
-PROJECT_DIR = paths.WORKING_FOLDER / "projects in work" / "sheet_music_inventory"
+PROJECT_DIR = paths.PROJECT_DIR
 LIBRARY = PROJECT_DIR / "Sheet Music Box"
 DB_PATH = PROJECT_DIR / "sheet_music.db"
-SCHEMA_PATH = PROJECT_DIR / "schema.sql"
+SCHEMA_PATH = paths.REPO_ROOT / "schema.sql"
 FULL_RESULTS = PROJECT_DIR / "full_run" / "full_results.json"
 XLSX_PATH = PROJECT_DIR / "Sheet_Music_Inventory v2.xlsx"
 EXCLUDE_DIRS = {"_possible dupes"}

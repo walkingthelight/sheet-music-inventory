@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data: the PDF library, the database and legacy inventories live outside the repo; see paths.py
+*.pdf
+*.db
+*.sqlite
+*.xlsx
+*.csv

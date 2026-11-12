@@ -1,0 +1,2 @@
+# pip dependencies. smi_extract_works.py also needs pdftoppm (poppler) and Ollama with qwen2.5vl:7b (not pip).
+openpyxl>=3.1
